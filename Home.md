@@ -30,11 +30,11 @@ Ejemplo:
 ```python
 # Mal
 def f():
-pass
+    pass
 
 # Bien
 def calcular_promedio(numeros):
-return sum(numeros) / len(numeros)
+    return sum(numeros) / len(numeros)
 ```
 
 ### 1.2. Constantes
@@ -54,7 +54,7 @@ PI = 3.14159
 Ejemplo:
 ```python
 def funcion_ejemplo():
-print("Hola Mundo")
+    print("Hola Mundo")
 ```
 
 - **Espaciado**:
@@ -74,9 +74,9 @@ Ejemplo:
 ```python
 # Calcular el promedio de una lista de números
 def calcular_promedio(numeros):
-suma = sum(numeros)
-cantidad = len(numeros)
-return suma / cantidad
+    suma = sum(numeros)
+    cantidad = len(numeros)
+    return suma / cantidad
 ```
 
 ## 4. Importaciones
@@ -98,9 +98,9 @@ con `except Exception`.
 Ejemplo:
 ```python
 try:
-resultado = dividir(10, 0)
+    resultado = dividir(10, 0)
 except ZeroDivisionError:
-print("No se puede dividir por cero.")
+    print("No se puede dividir por cero.")
 ```
 
 ## 6. Documentación
@@ -112,16 +112,16 @@ información relevante.
 Ejemplo:
 ```python
 def calcular_promedio(numeros):
-"""
-Calcula el promedio de una lista de números.
+    """
+    Calcula el promedio de una lista de números.
 
-Parámetros:
-numeros (list): Lista de números para calcular el promedio.
+    Parámetros:
+    numeros (list): Lista de números para calcular el promedio.
 
-Retorna:
-float: El promedio de los números.
-"""
-return sum(numeros) / len(numeros)
+    Retorna:
+    float: El promedio de los números.
+    """
+    return sum(numeros) / len(numeros)
 ```
 
 Siguiendo estas convenciones, puedes asegurarte de que tu código Python sea fácil de leer,
