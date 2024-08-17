@@ -1,10 +1,19 @@
 # Articulos de lectura
 
+**TUTORIALES**:
+
 - [Tutorial oficial de Django](https://docs.djangoproject.com/es/5.0/intro/)
-- [Implementando roles](https://permify.co/post/rbac-in-django/)
-- [Mas de roles](https://forum.djangoproject.com/t/how-to-create-custom-users-with-different-roles-types/20772)
+  
+**RECOMENDACIONES**:
+
 - [FBV vs CBV](https://spookylukey.github.io/django-views-the-right-way/)
 - [Code standars](https://docs.pylint.org/tutorial.html)
+
+**CREACION DE ROLES**:
+
+- [Implementando roles](https://permify.co/post/rbac-in-django/)
+- [Control basado en roles](https://seldomindia.com/implementing-role-based-access-control-in-django/)
+- [Foro Django acerca de roles](https://forum.djangoproject.com/t/how-to-create-custom-users-with-different-roles-types/20772)
 
 ---
 
@@ -575,7 +584,9 @@ aplicación Django, asegurando que solo los usuarios autorizados puedan realizar
 acciones.
 
 ```python
-# ----- modles.py -------
+# -----------------------
+# -     models.py       -
+# -----------------------
 
 # Definición de un permiso personalizado heredando de Permission de Django
 from django.contrib.auth.models import Permission
@@ -588,7 +599,9 @@ class CustomPermission(Permission):
     def __str__(self):
         return self.name  # Representación en cadena del permiso
 
-# ----- views.py -------
+# ----------------------
+# -     views.py       -
+# ----------------------
 
 from django.contrib.auth.decorators import login_required, permission_required
 from django.shortcuts import render
@@ -608,7 +621,9 @@ def my_view(request):
         # Si el usuario no tiene el permiso, muestra contenido denegado
         return render(request, 'denied_content.html')
 
-# ------ urls.py -------
+# ----------------------
+# -      urls.py       -
+# ----------------------
 
 from django.urls import path
 from . import views
@@ -617,7 +632,9 @@ urlpatterns = [
     path('view/', views.my_view, name='my-view'),  # Ruta asociada a la vista
 ]
 
-# ----- tempaltes/allowed_content.html -------
+# --------------------------------------------
+# -     tempaltes/allowed_content.html       -
+# --------------------------------------------
 
 # Contenido HTML mostrado si el usuario tiene el permiso
 <h1>Contenido permitido</h1>
@@ -626,7 +643,3 @@ urlpatterns = [
 # Contenido HTML mostrado si el usuario no tiene el permiso
 <h1>Acceso denegado</h1>
 ```
-
-**ARTICULOS**:
-
-- [Control basado en roles](https://seldomindia.com/implementing-role-based-access-control-in-django/)
