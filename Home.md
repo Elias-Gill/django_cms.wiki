@@ -2,7 +2,7 @@
 
 Para este proyecto llegamos al acuerdo en utilizar las siguientes tecnologias:
 
-- [Django](django.md)
+- [Django](Django.md)
 - [Bulma](https://bulma.io/)
 
 # Configuracion de su editor
@@ -50,7 +50,7 @@ seguiran los siguientes lineamientos:
 ## Convencion de commits
 
 Para mantener el historial de commits vamos a utilizar el estandar de los [conventional
-commits](./Conventional commits.md).
+commits](Conventional commits.md).
 
 Es preciso que los mensajes de commit sean entendibles y descriptivos.
 No se aceptan mensajes de commit como "se creo una variable", "feature nueva", "solucione un
