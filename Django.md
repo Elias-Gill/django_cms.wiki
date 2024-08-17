@@ -3,8 +3,8 @@
 - [Tutorial oficial de Django](https://docs.djangoproject.com/es/5.0/intro/)
 - [Implementando roles](https://permify.co/post/rbac-in-django/)
 - [Mas de roles](https://forum.djangoproject.com/t/how-to-create-custom-users-with-different-roles-types/20772)
-- [FBV vs CBV](https://spookylukey.github.io/django-views-the-right-way/)
-- [Code standars](https://docs.pylint.org/tutorial.html)
+- [FBV vs CBV](https://spookylukey.github.io/django-views-the-right-way/)
+- [Code standars](https://docs.pylint.org/tutorial.html)
 
 ---
 
@@ -24,27 +24,27 @@ django-admin startproject <mysite>
 Esto generara la siguiente estructura de archivos:
 
 - The outer mysite/ root directory is a container for your project.
-Its name doesn’t matter to Django; you can rename it to anything you like.
-manage.py:
-Una utilidad de la línea de comandos que le permite interactuar con este proyecto Django de
-diferentes formas.
+  Its name doesn’t matter to Django; you can rename it to anything you like.
+  manage.py:
+  Una utilidad de la línea de comandos que le permite interactuar con este proyecto Django de
+  diferentes formas.
 - En interior del directorio `mysite/` es el propio paquete de Python para su proyecto.
-Su nombre es el nombre del paquete de Python que usted tendrá que utilizar para importar
-todo dentro de este (por ejemplo, mysite.urls).
+  Su nombre es el nombre del paquete de Python que usted tendrá que utilizar para importar
+  todo dentro de este (por ejemplo, mysite.urls).
 - `mysite/__init__.py`:
-Un archivo vacío que le indica a Python que este directorio debería ser considerado como un
-paquete Python.
+  Un archivo vacío que le indica a Python que este directorio debería ser considerado como un
+  paquete Python.
 - `mysite/settings.py`:
-Ajustes/configuración para este proyecto Django.
-Django settings le indicará todo sobre cómo funciona la configuración.
+  Ajustes/configuración para este proyecto Django.
+  Django settings le indicará todo sobre cómo funciona la configuración.
 - `mysite/urls.py`:
-Las declaraciones URL para este proyecto Django; una «tabla de contenidos» de su sitio
-basado en Django.
+  Las declaraciones URL para este proyecto Django; una «tabla de contenidos» de su sitio
+  basado en Django.
 - `mysite/asgi.py`:
-An entry-point for ASGI-compatible web servers to serve your project.
+  An entry-point for ASGI-compatible web servers to serve your project.
 - `mysite/wsgi.py`:
-Un punto de entrada para que los servidores web compatibles con WSGI puedan servir su
-proyecto.
+  Un punto de entrada para que los servidores web compatibles con WSGI puedan servir su
+  proyecto.
 
 El archivo `manage.py` contiene todos los comandos necesarios para nuestro proyecto con django.
 
@@ -63,7 +63,7 @@ Esto creara otro directorio nuevo que contiene nuestra nueva app.
 Este directorio contiene:
 
 - Una carpeta `migrations` que contiene las migraciones de la base de datos para nuestros
-modelos
+  modelos
 - Un archivo `admin.py` donde se encuentra los modelos para las cuentas de administrador
 - Un archivo `apps.py` con la configuracion de la app
 - Un archivo `models.py` con los modelos para la base de datos
@@ -496,11 +496,11 @@ proyectos Django.
 
 Sus principales funciones son:
 - Minificación:
-Reduce el tamaño de archivos CSS y JavaScript eliminando espacios en blanco, comentarios y
-otros caracteres innecesarios.
+  Reduce el tamaño de archivos CSS y JavaScript eliminando espacios en blanco, comentarios y
+  otros caracteres innecesarios.
 - Concatenación:
-Combina múltiples archivos CSS o JavaScript en uno solo para reducir el número de
-solicitudes HTTP al servidor, lo que mejora el rendimiento.
+  Combina múltiples archivos CSS o JavaScript en uno solo para reducir el número de
+  solicitudes HTTP al servidor, lo que mejora el rendimiento.
 
 ```html
 {% load compress %}
@@ -515,7 +515,7 @@ solicitudes HTTP al servidor, lo que mejora el rendimiento.
 {% endcompress %}
 ```
 
-# Extending user authentication
+# Extension del modelo User
 
 Para extender el sistema de autenticacion de Django, se puede utilizar:
 
@@ -535,3 +535,98 @@ autenticacion:
 ```python
 AUTH_USER_MODEL = 'core.User'
 ```
+
+
+# Asignacion de roles
+
+El sistema de roles en Django permite gestionar el acceso basado en roles (RBAC), donde
+diferentes usuarios pueden tener diferentes niveles de acceso según sus roles.
+Para implementarlo, sigue estos pasos:
+
+1. **Definir Roles y Permisos**:
+   Usa el modelo `Permission` de Django para definir permisos personalizados.
+   Estos permisos pueden relacionarse con operaciones CRUD o acciones específicas en tu
+   aplicación.
+
+2. **Asignar Permisos a Roles**:
+   Asigna los permisos definidos a los roles correspondientes.
+   Puedes hacer esto manualmente o mediante scripts de migración.
+
+3. **Verificar Permisos**:
+   Usa el método `user.has_perm()` para verificar si un usuario tiene un permiso específico
+   en tus vistas o plantillas.
+
+4. **Control de Acceso Basado en Roles**:
+   Modifica tus plantillas para mostrar condicionalmente menús u elementos de la interfaz de
+   usuario basados en el rol del usuario.
+   También puedes crear decoradores personalizados o middleware que verifiquen el rol del
+   usuario autenticado y permitan o denieguen el acceso según el rol asignado.
+
+5. **Roles Predefinidos**:
+   Django proporciona un atributo `is_superuser` para el modelo `User` incorporado, que puedes
+   usar para identificar superusuarios o administradores con acceso total.
+
+6. **Pruebas**:
+   Prueba tu implementación de RBAC exhaustivamente para asegurarte de que los usuarios están
+   correctamente restringidos según sus roles.
+
+Este proceso te permite crear un sistema de control de acceso flexible y seguro en tu
+aplicación Django, asegurando que solo los usuarios autorizados puedan realizar ciertas
+acciones.
+
+```python
+# ----- modles.py -------
+
+# Definición de un permiso personalizado heredando de Permission de Django
+from django.contrib.auth.models import Permission
+
+class CustomPermission(Permission):
+    class Meta:
+    verbose_name = "Custom Permission"  # Nombre singular del permiso personalizado
+    verbose_name_plural = "Custom Permissions"  # Nombre plural del permiso personalizado
+
+    def __str__(self):
+        return self.name  # Representación en cadena del permiso
+
+# ----- views.py -------
+
+from django.contrib.auth.decorators import login_required, permission_required
+from django.shortcuts import render
+from .models import CustomPermission
+
+# Función para crear un permiso personalizado si no existe
+def create_custom_permission():
+    custom_permission, _ = CustomPermission.objects.get_or_create(name='custom_permission_name')
+
+# Vista que verifica si el usuario tiene el permiso personalizado
+def my_view(request):
+        # Verifica si el usuario tiene el permiso especificado
+    if request.user.has_perm('myapp.custom_permission_name'):
+        # Si el usuario tiene el permiso, muestra contenido permitido
+        return render(request, 'allowed_content.html')
+    else:
+        # Si el usuario no tiene el permiso, muestra contenido denegado
+        return render(request, 'denied_content.html')
+
+# ------ urls.py -------
+
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('view/', views.my_view, name='my-view'),  # Ruta asociada a la vista
+]
+
+# ----- tempaltes/allowed_content.html -------
+
+# Contenido HTML mostrado si el usuario tiene el permiso
+<h1>Contenido permitido</h1>
+
+# templates/denied_content.html
+# Contenido HTML mostrado si el usuario no tiene el permiso
+<h1>Acceso denegado</h1>
+```
+
+**ARTICULOS**:
+
+- [Control basado en roles](https://seldomindia.com/implementing-role-based-access-control-in-django/)

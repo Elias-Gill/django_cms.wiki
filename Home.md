@@ -1,128 +1,91 @@
-# Convenciones de Código en Python
+# Desarrollo del proyecto
 
-Este documento ofrece una guía sobre las mejores prácticas y convenciones recomendadas para
-escribir código en Python.
-Seguir estas convenciones ayuda a mejorar la legibilidad del código, facilita su mantenimiento
-y mejora la colaboración entre desarrolladores.
+Para este proyecto llegamos al acuerdo en utilizar las siguientes tecnologias:
 
-## 1. Nomenclatura
+- [Django](django.md)
+- [Bulma](https://bulma.io/)
 
-### 1.1. Variables y Funciones
+# Configuracion de su editor
 
-- **Variables**:
-  Utilizar nombres descriptivos y significativos.
-  Evitar el uso de nombres genéricos como `i`, `j`, `x`, etc., a menos que sean índices
-  claros en un bucle.
+El editor para el trabajo es a libre eleccion en tanto cumpla con las siguientes
+configuraciones:
 
-Ejemplo:
-```python
-# Mal
-i = 0
+- **Linter**:
+  configurar la integracion con `pylint` para control de estilo de codigo.
+- **Formatter**:
+  Configurar la integracion con `Black` para el formateo automatico de codigo.
+  Ademas, configurar la integracion con `Isort` para el formateo de imports.
 
-# Bien
-counter = 0
+### VSCode
+
+Para la configuracion de VSCode se pueden instalar las siguientes extensiones:
+
+- Pylint (by Microsoft)
+- Black (by Microsoft)
+- Isort (by Microsoft)
+- Python extensions package (by Microsoft, se instala automaticamente al abrir un proyecto
+  python)
+
+Luego vaya a configuraciones y realice los siguientes cambios:
+
+- Tab size = 4
+- Activar el formateado automatico activando los siguientes:
+    + Format on Save
+    + Format on Save Mode poner en "modificationsIfAvailable"
+    + Format on Paste
+
+Buscar informacion relacionada para otros editores.
+
+# Convenciones de codigo
+
+Para evitar inconvenientes con la legibilidad del codigo y para mantener un formato uniforme se
+seguiran los siguientes lineamientos:
+
+- Las recomendaciones del estandar de [python](guia_de_estilos.md)
+- Utilizaremos **snake_case** para describir variables, funciones, metodos y nombres de
+  archivos.
+- Utilizar _constantes_ donde se pueda.
+  Evitar lo mas posible strings _"magicos"_ sueltos.
+
+## Convencion de commits
+
+Para mantener el historial de commits vamos a utilizar el estandar de los [conventional
+commits]("./Conventional commits.md").
+
+Es preciso que los mensajes de commit sean entendibles y descriptivos.
+No se aceptan mensajes de commit como "se creo una variable", "feature nueva", "solucione un
+bug", "pizza con ketchup".
+
+Un ejemplo de mensaje de commit bueno:
+```txt
+---- ejemplo 1 ----
+feat: soporte de creacion de usuarios
+
+Anadiendo la posibilidad de creacion de nuevos usuarios utilizando un form web.
+ticket: 1209
+
+---- ejemplo 2 ----
+fix: resolviendo problemas con creacion de usuario
+
+Resolviendo el bug de creacion de usuarios cuando la cedula es repetida
+ticket: 12093
 ```
 
-- **Funciones**:
-  Los nombres de las funciones deben ser verbos y describir claramente lo que hace la función.
+TODO:
+mas convenciones
 
-Ejemplo:
-```python
-# Mal
-def f():
-    pass
+# Workflow
 
-# Bien
-def calcular_promedio(numeros):
-    return sum(numeros) / len(numeros)
+TODO:
+especificar Workflow 
+
+```
+┌──────┐     ┌────────┐     ┌─────┐     ┌────────┐     ┌────────┐
+│ jira │ ──> │ codigo │ ──> │ git │ ──> │ github │ ──> │ deploy │
+└──────┘     └────────┘     └─────┘     └────────┘     └────────┘
 ```
 
-### 1.2. Constantes
+# Testing
 
-Las constantes deben estar en mayúsculas con guiones bajos si contienen más de una palabra.
-
-Ejemplo:
-```python
-PI = 3.14159
-```
-
-## 2. Formateo
-
-- **Indentación**:
-  Usar cuatro espacios para cada nivel de indentación.
-
-Ejemplo:
-```python
-def funcion_ejemplo():
-    print("Hola Mundo")
-```
-
-- **Espaciado**:
-  Mantener un espacio alrededor de los operadores (por ejemplo, `=`).
-
-Ejemplo:
-```python
-x = 10
-```
-
-## 3. Comentarios
-
-Los comentarios deben ser claros y útiles.
-Explicar por qué se hizo algo, no solo qué se hizo.
-
-Ejemplo:
-```python
-# Calcular el promedio de una lista de números
-def calcular_promedio(numeros):
-    suma = sum(numeros)
-    cantidad = len(numeros)
-    return suma / cantidad
-```
-
-## 4. Importaciones
-
-Organizar importaciones en el siguiente orden:
-bibliotecas estándar, terceros, locales.
-
-Ejemplo:
-```python
-import math
-from mi_modulo_personalizado import mi_funcion
-```
-
-## 5. Manejo de Excepciones
-
-Usar excepciones específicas cuando sea posible, en lugar de capturar todas las excepciones
-con `except Exception`.
-
-Ejemplo:
-```python
-try:
-    resultado = dividir(10, 0)
-except ZeroDivisionError:
-    print("No se puede dividir por cero.")
-```
-
-## 6. Documentación
-
-Documentar funciones y clases usando docstrings.
-Esto incluye una breve descripción, parámetros, valores devueltos y cualquier otra
-información relevante.
-
-Ejemplo:
-```python
-def calcular_promedio(numeros):
-    """
-    Calcula el promedio de una lista de números.
-
-    Parámetros:
-    numeros (list): Lista de números para calcular el promedio.
-
-    Retorna:
-    float: El promedio de los números.
-    """
-    return sum(numeros) / len(numeros)
-```
-
-Siguiendo estas convenciones, puedes asegurarte de que tu código Python sea fácil de leer,
-mantener y colaborar con otros desarrolladores.
+TODO:
+especificar formas de hacer testeo y workflow
