@@ -1,4 +1,4 @@
-# Proyectos para copiar, ejem, inspirarse
+## Proyectos para copiar, ejem, inspirarse
 
 - https://github.com/Angatupyry/is2 (leer el readme)
 - https://github.com/ALK222/BanqueoIS2
@@ -9,11 +9,11 @@
 - https://github.com/lautroche/IS2
 - https://github.com/fabr0d/ProyectoFinal-IS2
 
-# Proyectos con python + htmx
+## Proyectos con python + htmx
 
 - https://github.com/vaaibhavsharma/djangohtmx
 
-# Librerias interesantes
+## Librerias interesantes
 
 - [Bootstrap Template Builder](https://bootsnipp.com/builder)
 - [Bulma](https://bulma.io/)
@@ -23,6 +23,5 @@
 - [Stripe](https://stripe.com/es)
 - [Stripe django](https://testdriven.io/blog/django-stripe-tutorial/)
 - [Editor markdown](https://forum.djangoproject.com/t/markdown-editor-for-django/423)
-
-<a href="https://themeselection.com/">ThemeSelection</a>
+- [Temas para bootstrap](https://themeselection.com/)
 
