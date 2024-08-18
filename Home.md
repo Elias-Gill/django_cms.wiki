@@ -1,9 +1,17 @@
 # Desarrollo del proyecto
 
-Para este proyecto llegamos al acuerdo en utilizar las siguientes tecnologias:
+Para este proyecto llegamos al acuerdo en utilizar las siguientes **dependencias**:
 
 - [Django](Django.md)
 - [Bulma](https://bulma.io/)
+- [Poetry](https://python-poetry.org/) (instalar con pip)
+- Python 3.11 o 3.12
+- Git 
+- Github
+- El editor de su preferencia (ver configuracion)
+- Jira
+
+El proyecto se garantiza que se pueda correr desde la **terminal** de comandos.
 
 # Configuracion de su editor
 
@@ -11,18 +19,19 @@ El editor para el trabajo es a libre eleccion en tanto cumpla con las siguientes
 configuraciones:
 
 - **Linter**:
-  configurar la integracion con `pylint` para control de estilo de codigo.
+  Configurar la integracion con `pylint` y `djlint` para control de estilo de codigo.
 - **Formatter**:
   Configurar la integracion con `Black` para el formateo automatico de codigo.
   Ademas, configurar la integracion con `Isort` para el formateo de imports.
 
-### VSCode
+### Configuracion de VSCode
 
 Para la configuracion de VSCode se pueden instalar las siguientes extensiones:
 
 - Pylint (by Microsoft)
 - Black (by Microsoft)
 - Isort (by Microsoft)
+- Djlint (de Monosans)
 - Python extensions package (by Microsoft, se instala automaticamente al abrir un proyecto
   python)
 
@@ -42,15 +51,17 @@ Para evitar inconvenientes con la legibilidad del codigo y para mantener un form
 seguiran los siguientes lineamientos:
 
 - Las recomendaciones del estandar de [python](guia_de_estilos.md)
+- Nombrar las funciones, metodos y archivos con nombres en **ingles**.
 - Utilizaremos **snake_case** para describir variables, funciones, metodos y nombres de
   archivos.
+  Para nombrar _aplicaciones_ usaremos **KebabCase** y las guardaremos en la carpeta _modulos_.
 - Utilizar _constantes_ donde se pueda.
-  Evitar lo mas posible strings _"magicos"_ sueltos.
+  Evitar lo mas posible los strings _"magicos"_.
 
 ## Convencion de commits
 
-Para mantener el historial de commits vamos a utilizar el estandar de los [conventional
-commits](Conventional_commits.md).
+Para mantener el historial de commits vamos a utilizar el estandar de los
+[conventional commits](Conventional_commits.md).
 
 Es preciso que los mensajes de commit sean entendibles y descriptivos.
 No se aceptan mensajes de commit como "se creo una variable", "feature nueva", "solucione un

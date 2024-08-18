@@ -30,9 +30,18 @@
 - Editar y eliminar categoría solo es opcional, obviamente eliminar si tiene contenidos no se
   puede eliminar.
 
-## Desgloce
+Flujo de publicacion de contenidos:
 
-TODO
+```txt
+          No aprobado
+  ┌────────────────────────┐
+  ∨                        │
+┌───────┐                ┌────────┐  aprobado      ┌────────────┐  aprobado   ┌─────────────────────────┐
+│ autor │ ─────────────> │ editor │ ─────────────> │ publicador │ ──────────> │ Se publica el contenido │
+└───────┘                └────────┘                └────────────┘             └─────────────────────────┘
+                           ∧        No aprobado      │
+                           └─────────────────────────┘
+```
 
 # Cambios v1
 ## Principal
@@ -78,9 +87,9 @@ Se debe agregar un estado "en edicion".
 
                                           ┌──────────────────┐
                                           ∨                  │
-┌────────────────┐     ┌──────────┐     ┌────────────┐     ┌────────────────────────┐     ┌───────────┐     ┌──────────┐
-│ estado inicial │ ──> │ borrador │ ──> │ en edicion │ ──> │ en espera del publicar │ ──> │ publicado │ ──> │ inactivo │
-└────────────────┘     └──────────┘     └────────────┘     └────────────────────────┘     └───────────┘     └──────────┘
+┌────────────────┐     ┌──────────┐     ┌────────────┐     ┌───────────────────────┐     ┌───────────┐     ┌──────────┐
+│ estado inicial │ ──> │ borrador │ ──> │ en edicion │ ──> │ en espera de publicar │ ──> │ publicado │ ──> │ inactivo │
+└────────────────┘     └──────────┘     └────────────┘     └───────────────────────┘     └───────────┘     └──────────┘
                          ∧                                   │
                          └───────────────────────────────────┘
 ```

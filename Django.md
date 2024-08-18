@@ -11,8 +11,9 @@
 
 **CREACION DE ROLES**:
 
+- [Documentacion roles](https://docs.djangoproject.com/en/4.2/topics/auth/default/)
 - [Implementando roles](https://permify.co/post/rbac-in-django/)
-- [Control basado en roles](https://seldomindia.com/implementing-role-based-access-control-in-django/)
+- [Video tutorial](https://www.youtube.com/watch?v=p17T7uZKgFg)
 - [Foro Django acerca de roles](https://forum.djangoproject.com/t/how-to-create-custom-users-with-different-roles-types/20772)
 
 ---
@@ -468,7 +469,7 @@ Para utilizar nuestro estilo:
 
 ```html
 {% load static %}
-{% extends "base.html" %}
+{% txtends "base.html" %}
 <link rel="stylesheet" href="{% static 'polls/style.css' %}">
 ```
 
@@ -584,62 +585,7 @@ aplicación Django, asegurando que solo los usuarios autorizados puedan realizar
 acciones.
 
 ```python
-# -----------------------
-# -     models.py       -
-# -----------------------
-
-# Definición de un permiso personalizado heredando de Permission de Django
-from django.contrib.auth.models import Permission
-
-class CustomPermission(Permission):
-    class Meta:
-    verbose_name = "Custom Permission"  # Nombre singular del permiso personalizado
-    verbose_name_plural = "Custom Permissions"  # Nombre plural del permiso personalizado
-
-    def __str__(self):
-        return self.name  # Representación en cadena del permiso
-
-# ----------------------
-# -     views.py       -
-# ----------------------
-
-from django.contrib.auth.decorators import login_required, permission_required
-from django.shortcuts import render
-from .models import CustomPermission
-
-# Función para crear un permiso personalizado si no existe
-def create_custom_permission():
-    custom_permission, _ = CustomPermission.objects.get_or_create(name='custom_permission_name')
-
-# Vista que verifica si el usuario tiene el permiso personalizado
-def my_view(request):
-        # Verifica si el usuario tiene el permiso especificado
-    if request.user.has_perm('myapp.custom_permission_name'):
-        # Si el usuario tiene el permiso, muestra contenido permitido
-        return render(request, 'allowed_content.html')
-    else:
-        # Si el usuario no tiene el permiso, muestra contenido denegado
-        return render(request, 'denied_content.html')
-
-# ----------------------
-# -      urls.py       -
-# ----------------------
-
-from django.urls import path
-from . import views
-
-urlpatterns = [
-    path('view/', views.my_view, name='my-view'),  # Ruta asociada a la vista
-]
-
-# --------------------------------------------
-# -     tempaltes/allowed_content.html       -
-# --------------------------------------------
-
-# Contenido HTML mostrado si el usuario tiene el permiso
-<h1>Contenido permitido</h1>
-
-# templates/denied_content.html
-# Contenido HTML mostrado si el usuario no tiene el permiso
-<h1>Acceso denegado</h1>
+from django.contrib.auth.models import Group
+my_group = Group.objects.get(name='my_group_name') 
+my_group.user_set.add(your_user)
 ```
