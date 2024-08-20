@@ -2,14 +2,17 @@
 
 - [Modelo de roles en App completa](https://www.permit.io/blog/fine-grained-authorization-with-django)
 - [Htmx + Django](https://github.com/vaaibhavsharma/djangohtmx)
+- [Ship/Show/Ask (git workflow)](https://martinfowler.com/articles/ship-show-ask.html)
+- [ckeditor](https://ckeditor.com/)
+- [Django_pydoc](https://github.com/tareq403/django-pydoc)
 
 ## Proyectos para copiar, ejem, inspirarse
 
 - [Amigo de Juan Andres](https://github.com/aleins99/PROYECTO_IS2)
 - [Alexis](https://github.com/ale266/cms/)
 - [Reservaciones (un padrino de hace 7 anhos)](https://github.com/Darthcjba/is2)
-- [ Un vago de Peru ](https://github.com/fabr0d/ProyectoFinal-IS2)
-- [Nqv, pero esta muy lindo el proyecto](https://github.com/sebassmtz/microservices-IS2)
+- [Un vago de Peru](https://github.com/fabr0d/ProyectoFinal-IS2)
+- [Nqv, pero esta muy lindo el proyecto](https://github.com/sebassmtz/microservices-IS2)
 
 ## Librerias interesantes
 

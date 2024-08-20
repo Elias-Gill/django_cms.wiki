@@ -82,13 +82,13 @@ Resolviendo el bug de creacion de usuarios cuando la cedula es repetida
 ticket: 12093
 ```
 
-TODO:
-mas convenciones
-
 # Workflow
 
-TODO:
-especificar Workflow 
+Para el workflow con las herramientas de desarrollo utilizaremos el siguiente workflow:
+
+- Para le manejo de git y github se utilizara `trunk based`.
+- TODO:
+  anadir mas cosas
 
 ```
 ┌──────┐     ┌────────┐     ┌─────┐     ┌────────┐     ┌────────┐
@@ -99,4 +99,4 @@ especificar Workflow
 # Testing
 
 TODO:
-especificar formas de hacer testeo y workflow
+especificar formas de hacer testeo

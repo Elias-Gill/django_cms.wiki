@@ -1,3 +1,12 @@
+# Cambios v3
+
+Para el hito 2 debemos:
+
+- Tener montado el entorno de pruebas unitarias.
+- La documentacion automatica de codigo (django_pydoc)
+- Debemos tener funcional el sistema de roles y permisos
+- Integracion de pruebas automatizadas con el IDE.
+
 # Cambios v2
 ## Notas del profesor
 
