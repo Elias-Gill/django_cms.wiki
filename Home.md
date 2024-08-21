@@ -100,6 +100,14 @@ Para el workflow con las herramientas de desarrollo utilizaremos el siguiente wo
 Para el testing utilizaremos pytest
 Instalacion: En el entorno virtual activado ejecutamos ```pip install pytest pytest-django```
 Documentacion -> https://docs.pytest.org/en/stable/contents.html
+Se debe crear en el directorio raiz del proyecto el archivo `#pytest.ini`
+Formato del contenido:
+```
+[pytest]
+DJANGO_SETTING_MODULE= nombreproyecto.settings
 
+python_files = test.py test_*.py *_tests.py
+ #Aqui llamaremos de esta forma a los archivos .py que llamaran a las funciones para probarlas```
 TODO:
+
 especificar formas de hacer testeo 
