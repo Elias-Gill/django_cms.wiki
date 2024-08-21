@@ -1,4 +1,4 @@
-# Desarrollo del proyecto
+# Manual de desarrollo
 
 Para este proyecto llegamos al acuerdo en utilizar las siguientes **dependencias**:
 
@@ -13,7 +13,38 @@ Para este proyecto llegamos al acuerdo en utilizar las siguientes **dependencias
 
 El proyecto se garantiza que se pueda correr desde la **terminal** de comandos.
 
-# Configuracion de su editor
+## Configuracion del entorno
+
+### Instalacion de dependencias
+
+Primero debe asegurarse de tener instalados `python 3.11 o 3.12` y el comando `pip`
+(generalmente ya viene en la instalacion de python).
+
+Una vez que ya cuente con las dependencias necesarias debe proceder a instalar `poetry`, el
+cual es el manejador de paquetes y dependencias que utilizamos en este proyecto.
+Para ello puede ejecutar el siguiente comando:
+
+```bash
+pip install poetry
+```
+
+O realizar la instalacion con su manejador de paquetes en caso de estar utilizando _linux_.
+
+Luego de instalar poetry se recomienda crear y activar un ambiente virtual, aunque no es
+necesario.
+Para ello consulte la documentacion oficial:
+https://docs.python.org/es/3/tutorial/venv.html
+
+Luego puede pasar a instalar las dependencias de manera automatica utilizando el comando:
+
+```bash
+poetry install
+```
+
+Poetry se encargara de descargar e instalar las versiones de librerias necesarias tanto para el
+desarrollo como para el deploy de nuestro proyecto.
+
+### configuracion del editor
 
 El editor para el trabajo es a libre eleccion en tanto cumpla con las siguientes
 configuraciones:
@@ -24,7 +55,7 @@ configuraciones:
   Configurar la integracion con `Black` para el formateo automatico de codigo.
   Ademas, configurar la integracion con `Isort` para el formateo de imports.
 
-### Configuracion de VSCode
+#### Configuracion de VSCode
 
 Para la configuracion de VSCode se pueden instalar las siguientes extensiones:
 
@@ -45,7 +76,7 @@ Luego vaya a configuraciones y realice los siguientes cambios:
 
 Buscar informacion relacionada para otros editores.
 
-# Convenciones de codigo
+## Convenciones de codigo
 
 Para evitar inconvenientes con la legibilidad del codigo y para mantener un formato uniforme se
 seguiran los siguientes lineamientos:
@@ -58,7 +89,7 @@ seguiran los siguientes lineamientos:
 - Utilizar _constantes_ donde se pueda.
   Evitar lo mas posible los strings _"magicos"_.
 
-## Convencion de commits
+### Convencion de commits
 
 Para mantener el historial de commits vamos a utilizar el estandar de los
 [conventional commits](Conventional_commits.md).
@@ -82,7 +113,7 @@ Resolviendo el bug de creacion de usuarios cuando la cedula es repetida
 ticket: 12093
 ```
 
-# Workflow
+## Workflow
 
 Para el workflow con las herramientas de desarrollo utilizaremos el siguiente workflow:
 
@@ -96,15 +127,13 @@ Para el workflow con las herramientas de desarrollo utilizaremos el siguiente wo
 └──────┘     └────────┘     └─────┘     └────────┘     └────────┘
 ```
 
-# Testing
-Para el testing utilizaremos pytest
-Instalacion: En el entorno virtual activado ejecutamos ```pip install pytest pytest-django```
-Documentacion -> https://docs.pytest.org/en/stable/contents.html
-Se debe crear en el directorio raiz del proyecto el archivo `#pytest.ini`
-Formato del contenido:
-```
-[pytest]
-DJANGO_SETTING_MODULE= nombreproyecto.settings
+## Testing
 
-python_files = test.py test_*.py *_tests.py
- #Aqui llamaremos de esta forma a los archivos .py que llamaran a las funciones para probarlas```
+Para ejecutar la suit de test basta con tener todas las dependencias instaladas (ver seccion de
+dependencias) y ejecutar el comando:
+
+```bash
+pytest
+```
+
+Este comando ejecutara la suit de tests y generara el informe correspondiente.
