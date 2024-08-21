@@ -98,7 +98,7 @@ Para el workflow con las herramientas de desarrollo utilizaremos el siguiente wo
 
 # Testing
 Para el testing utilizaremos pytest
-Instalacion: En el entorno virtual activado ejecutamos pip install pytest pytest-django
+Instalacion: En el entorno virtual activado ejecutamos ```pip install pytest pytest-django```
 Documentacion -> https://docs.pytest.org/en/stable/contents.html
 
 TODO:
