@@ -1,12 +1,13 @@
-## Lecturas y ejemplos
+## Librerias del proyecto
 
-- [Modelo de roles en App completa](https://www.permit.io/blog/fine-grained-authorization-with-django)
-- [Htmx + Django](https://github.com/vaaibhavsharma/djangohtmx)
-- [Ship/Show/Ask (git workflow)](https://martinfowler.com/articles/ship-show-ask.html)
 - [ckeditor](https://ckeditor.com/)
 - [Django_pydoc](https://github.com/tareq403/django-pydoc)
+- [pytest](https://docs.pytest.org/en/stable/)
+- [Bulma](https://bulma.io/)
+- [Stripe](https://stripe.com/es)
+- [Stripe django](https://testdriven.io/blog/django-stripe-tutorial/)
 
-## Proyectos para copiar, ejem, inspirarse
+## Proyectos para "inspirarse"
 
 - [Amigo de Juan Andres](https://github.com/aleins99/PROYECTO_IS2)
 - [Alexis](https://github.com/ale266/cms/)
@@ -17,12 +18,15 @@
 ## Librerias interesantes
 
 - [Bootstrap Template Builder](https://bootsnipp.com/builder)
-- [Bulma](https://bulma.io/)
 - [Sneat templates para bootstrap](https://demos.themeselection.com/sneat-bootstrap-html-admin-template/documentation/django-init-installation.html)
 - [Pagina para templates](https://themeselection.com/item/category/django-admin-template/) 
 - [facebook comment plugin](https://developers.facebook.com/docs/plugins/comments/)
-- [Stripe](https://stripe.com/es)
-- [Stripe django](https://testdriven.io/blog/django-stripe-tutorial/)
 - [Editor markdown](https://forum.djangoproject.com/t/markdown-editor-for-django/423)
 - [Temas para bootstrap](https://themeselection.com/)
 
+## Lecturas
+
+- [Modelo de roles en App completa](https://www.permit.io/blog/fine-grained-authorization-with-django)
+- [Htmx + Django](https://github.com/vaaibhavsharma/djangohtmx)
+- [Ship/Show/Ask (git workflow)](https://martinfowler.com/articles/ship-show-ask.html)
+- [Git trunk based](https://www.opsatscale.com/getting-started/Git-Trunk-based-development/)
