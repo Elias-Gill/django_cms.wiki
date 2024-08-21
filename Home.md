@@ -108,6 +108,3 @@ DJANGO_SETTING_MODULE= nombreproyecto.settings
 
 python_files = test.py test_*.py *_tests.py
  #Aqui llamaremos de esta forma a los archivos .py que llamaran a las funciones para probarlas```
-TODO:
-
-especificar formas de hacer testeo 
