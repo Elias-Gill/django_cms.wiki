@@ -44,7 +44,7 @@ poetry install
 Poetry se encargara de descargar e instalar las versiones de librerias necesarias tanto para el
 desarrollo como para el deploy de nuestro proyecto.
 
-### configuracion del editor
+### Configuracion del editor
 
 El editor para el trabajo es a libre eleccion en tanto cumpla con las siguientes
 configuraciones:
