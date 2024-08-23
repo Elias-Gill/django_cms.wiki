@@ -30,3 +30,5 @@
 - [Htmx + Django](https://github.com/vaaibhavsharma/djangohtmx)
 - [Ship/Show/Ask (git workflow)](https://martinfowler.com/articles/ship-show-ask.html)
 - [Git trunk based](https://www.opsatscale.com/getting-started/Git-Trunk-based-development/)
+- [Ngnex + gunicorn](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu#step-5-completing-initial-project-setup)
+- [Blog IBM](https://www.ibm.com/topics/three-tier-architecture)

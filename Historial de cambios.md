@@ -1,3 +1,32 @@
+# Cambios v4
+
+**Diagrama de despliegue**
+
+- Diagrama de despliegue, es como un diagrama de componentes pero más agrupados
+- Todos los componentes del sistema hay que poner
+
+**Diagrama de componentes**
+
+- El diagrama de componentes busca principalmente la relación de los componente.
+- Poner la versión exacta de Postgresql qué vamos a usar (16.4.1 por ej.
+- Especificar librerias y versiones del front como Bootstrap, Javascript o jquery o react.
+- Pasarela de pago con su versión (stripe).
+- Otro componente es la librería qué usamos para conectar la Bd con Django (Psycopg2).
+- Si usamos apps de django, como de seguridad, debe también estar su versión.
+
+**Diagrama de paquetes**
+
+- Aparecen todos los paquetes que se importan a _Django_ y vamos a utilizar.
+- Anotar extended o herencia etc de una clase debe estar en el uml.
+- Dejar solo el _nombre_ de las clases (los atributos y métodos ya están en el diagrama de
+  clases).
+- Borrar el static.
+
+**Server de desarrollo y de produccion**
+
+- El server de produccion debe contar con la configuracion de un servidor de aplicaciones web
+  (como _NGINX_) con su configuracion de _WSGI_ con _Gunicorn_.
+
 # Cambios v3
 
 Para el hito 2 debemos:
