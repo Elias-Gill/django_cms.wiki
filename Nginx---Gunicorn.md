@@ -1,4 +1,3 @@
-# Gunicorn + Nginx
 
 **Overly simplified**:
 
@@ -7,7 +6,7 @@
 
 [Tutorial de instalacion](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu#step-5-completing-initial-project-setup).
 
-## Explicacion
+### Explicacion
 
 **Less simplified**:
 
