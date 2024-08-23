@@ -1,5 +1,3 @@
-[Blog IBM](https://www.ibm.com/topics/three-tier-architecture)
-
 
 In web development, the tiers have different names but perform similar functions:
 
@@ -18,3 +16,4 @@ In web development, the tiers have different names but perform similar functions
 - The **database server** is the data or backend tier of a web application.
   It runs on database management software, such as MySQL, Oracle, DB2, or PostgreSQL.
 
+[Blog IBM](https://www.ibm.com/topics/three-tier-architecture)
