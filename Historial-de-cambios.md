@@ -8,7 +8,7 @@
 **Diagrama de componentes**
 
 - El diagrama de componentes busca principalmente la relación de los componente.
-- Poner la versión exacta de Postgresql qué vamos a usar (16.4.1 por ej.
+- Poner la versión exacta de Postgresql y python qué vamos a usar (16.4.1 por ej.
 - Especificar librerias y versiones del front como Bootstrap, Javascript o jquery o react.
 - Pasarela de pago con su versión (stripe).
 - Otro componente es la librería qué usamos para conectar la Bd con Django (Psycopg2).
