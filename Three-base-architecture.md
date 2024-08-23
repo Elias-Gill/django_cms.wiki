@@ -1,5 +1,3 @@
-# Three-tier-architecture
-
 [Blog IBM](https://www.ibm.com/topics/three-tier-architecture)
 
 
