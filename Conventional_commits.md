@@ -1,4 +1,3 @@
-# Conventional commits, a good practice
 ## Definition
 Conventional Commits is a specification for writing commit messages in a way that is easy for
 humans and machines to understand.
