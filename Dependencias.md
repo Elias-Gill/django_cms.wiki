@@ -7,6 +7,7 @@
 - Bulma 1.0.2
 - Htmx 2.0.0
 - Stripe 2024-06-20 (literalmente esa es su version)
+- Discus
 - Nginx 1.27.1
 - Gunicorn 23.0.0
 
