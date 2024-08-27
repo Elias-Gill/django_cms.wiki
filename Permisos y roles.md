@@ -1,8 +1,7 @@
-# Sistema de roles y permisos
+## Sistema de roles y permisos
 
-Los roles y permisos son creados e inicializados mediante un comando que es
-`initialize_permissions`.
-Este comando crea los permisos necesarios del sistema, asi como los roles por defecto.
+Los roles por defecto y los permisos del sistema son creados e inicializados de manera
+automatica al realizar las migraciones.
 
 La estructura del sistema de roles se crea pensando en la posibilidad de tener roles "custom"
 por parte del usuario, los cuales pueden tener un grado de tuneo fino de permisos.
@@ -26,7 +25,7 @@ constantes.
 Para anadir nuevos permisos es **preciso que se creen nuevas constantes**, luego podremos
 agregar estos permisos nuevos dentro de la lista de permisos.
 
-Estos permisos seran generados automaticamente al correr el comando `initialize_permissions`.
+Estos permisos seran generados automaticamente luego de correr las migraciones.
 
 TODO:
 Ver para meter en el `settings.py` del ambiente de produccion, asi no tenemos que correr
@@ -36,11 +35,6 @@ manualmente este comando cada vez.
 
 Para anadir nuevos roles por defecto primero creamos constantes en el archivo `roles.py`.
 
-Luego de ello debemos registrar estos roles dentro del archivo
-`management/commands/initialize_permissions.py`, donde veremos una lista de roles por defecto
-del sistema, ahi agregaremos los roles seguido de una lista de permisos que seran asignados a
-dicho rol.
-
-Finalmente debemos asegurarnos de que estos roles por defecto no pueden ser eliminados.
-Para ello vamos al archivo `signals.py` donde agregamos a la lista de "default_roles" el nuevo
-rol que creamos.
+Luego de ello debemos registrar estos roles dentro de la lista de roles por defecto del
+sistema, ahi agregaremos los roles seguido de una lista de permisos que seran asignados a dicho
+rol.
