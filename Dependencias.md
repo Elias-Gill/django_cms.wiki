@@ -38,6 +38,10 @@
     + sphinxcontrib_serializinghtml-2.0.0
 - djlint-1.34.1
 - isort-5.13.2
+-sendgrid-django-4.2.0
+-sendgrid-3.6.5
+-crispy-bootstrap5-2024.2
+-django-crispy-forms-2.3
 
 ## Componentes de django
 
