@@ -137,3 +137,6 @@ pytest
 ```
 
 Este comando ejecutara la suit de tests y generara el informe correspondiente.
+
+ASi tambien una github action sera desplegada a modo de correr la suit de tests al meomento de
+realizar un pull request.
