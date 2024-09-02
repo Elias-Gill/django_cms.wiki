@@ -38,3 +38,19 @@ Para anadir nuevos roles por defecto primero creamos constantes en el archivo `r
 Luego de ello debemos registrar estos roles dentro de la lista de roles por defecto del
 sistema, ahi agregaremos los roles seguido de una lista de permisos que seran asignados a dicho
 rol.
+
+---
+### ⚠️ **IMPORTANT NOTICE**
+
+🚨🚨 **This is a big warning !** 🚨🚨
+
+Para anadir nuevos permisos se debe seguir la siguiente convencion:
+
+Comenzar con el nombre del modulo al que va dirigido el permiso.
+Ejs:
+
+- ROLE_VIEW_PERMISSION = "**role**_view_permission"
+- ROLE_MANAGE_PERMISSION = "**role**_manage_permission"
+- CATEGORY_MANAGE_PERMISSION = "**category**_manage_permission"
+
+Tanto para constantes como especialmente al codename del permiso.
