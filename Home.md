@@ -140,3 +140,14 @@ Este comando ejecutara la suit de tests y generara el informe correspondiente.
 
 ASi tambien una github action sera desplegada a modo de correr la suit de tests al meomento de
 realizar un pull request.
+
+# Ambiente de produccion
+
+Para el ambiente de produccion se tiene configuracioines especiales.
+Para ello se requiere setear una variable de entorno llamada `PRODUCTION_DEPLOY = true`.
+
+Con esto la configuracion especial de django para produccion sera cargada automaticamente.
+Ademas de ello para hacer que funcione el sistema de notificaciones por email se requiere de
+una API key de google para gmail.
+
+**TODO:** anadir mas info sobre produccion.
