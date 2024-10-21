@@ -6,6 +6,7 @@
 - [Bulma](https://bulma.io/)
 - [Stripe](https://stripe.com/es)
 - [Stripe django](https://testdriven.io/blog/django-stripe-tutorial/)
+- [Chartjs](https://www.chartjs.org/)
 
 ## Proyectos para "inspirarse"
 
@@ -23,6 +24,7 @@
 - [facebook comment plugin](https://developers.facebook.com/docs/plugins/comments/)
 - [Editor markdown](https://forum.djangoproject.com/t/markdown-editor-for-django/423)
 - [Temas para bootstrap](https://themeselection.com/)
+- [difflib](https://docs.python.org/3/library/difflib.html)
 
 ## Lecturas
 
@@ -32,3 +34,4 @@
 - [Git trunk based](https://www.opsatscale.com/getting-started/Git-Trunk-based-development/)
 - [Ngnex + gunicorn](https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu#step-5-completing-initial-project-setup)
 - [Blog IBM](https://www.ibm.com/topics/three-tier-architecture)
+

@@ -1,3 +1,12 @@
+# Cambios v5
+
+- poner confirmar para pasar de estado.
+- poner comentario para momento de volver y enviar tambien.
+- que el autor pueda inactivar lo suyo.
+- agregar cosas y graficos y exportar en formato tabular del financiero (como un dashboard).
+- que el admin pueda destacar manualmente un contenido.
+- Poder exportar el contenido del financiero y los graficos a formato excel.
+
 # Cambios v4
 
 **Diagrama de despliegue**

@@ -150,4 +150,9 @@ Con esto la configuracion especial de django para produccion sera cargada automa
 Ademas de ello para hacer que funcione el sistema de notificaciones por email se requiere de
 una API key de google para gmail.
 
-**TODO:** anadir mas info sobre produccion.
+### API_KEYS necesarias y variables de entorno
+
+```bash
+export DISQUS_API_KEY = "foobarfoobar"
+export SENDGRID_API_KEY = "foobarfoobar"
+```
