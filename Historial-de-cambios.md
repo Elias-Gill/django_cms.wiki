@@ -1,11 +1,12 @@
 # Cambios v5
 
-- poner confirmar para pasar de estado.
-- poner comentario para momento de volver y enviar tambien.
-- que el autor pueda inactivar lo suyo.
-- agregar cosas y graficos y exportar en formato tabular del financiero (como un dashboard).
-- que el admin pueda destacar manualmente un contenido.
-- Poder exportar el contenido del financiero y los graficos a formato excel.
+- Poner mensajes de confirmacion para las acciones en el tablero kanban.
+- Funcionalidad de agregar comentarios al momento de realizar las acciones en el tablero kanban (rechazar contenido, etc)
+- Agregar comentario al momento de inactivar/reactivar un contenido y mostrar eso en los logs.
+- Permitir al autor que pueda inactivar sus propios contenidos.
+- Agregar graficos (como un dashboard) a la vista del financiero.
+- Funcionalidad de exportar en formato tabular (excel) el reporte de la vista del financiero.
+- Funcionalidad para que el admin pueda destacar manualmente un contenido.
 
 # Cambios v4
 
